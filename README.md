@@ -1,3 +1,5 @@
+## NOTE: This repository is archived. Further development will continue at https://codeberg.org/scrapbry/mollusc-toolchain
+
 ## Build setup
 
 ### Setting up clangd
